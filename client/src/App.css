@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; }
+.lobby {
+  max-width: 360px; margin: 4rem auto; padding: 2rem;
+  background: #1e293b; border-radius: 8px;
+}
+.lobby label { display: block; margin: 1rem 0; }
+.lobby input { width: 100%; padding: 8px; margin-top: 4px; }
+.lobby button { padding: 8px 16px; cursor: pointer; }
+.hint { color: #94a3b8; font-size: 0.875rem; }
+.layout { display: grid; grid-template-columns: 240px 1fr; grid-template-rows: auto 1fr; min-height: 100vh; }
+header {
+  grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem;
+  padding: 0.75rem 1rem; background: #1e293b; border-bottom: 1px solid #334155;
+}
+header h1 { margin: 0; font-size: 1rem; }
+.invite { flex: 1; display: flex; gap: 0.5rem; }
+.invite input { flex: 1; padding: 6px 8px; background: #0f172a; border: 1px solid #475569; color: inherit; }
+.webrtc-badge { font-size: 0.75rem; color: #94a3b8; }
+.sidebar { padding: 1rem; background: #1e293b; border-right: 1px solid #334155; }
+.sidebar h2 { font-size: 0.75rem; text-transform: uppercase; color: #94a3b8; margin: 1rem 0 0.5rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; font-size: 0.875rem; }
+.notes { width: 100%; min-height: 200px; background: #0f172a; border: 1px solid #475569; color: inherit; padding: 8px; resize: vertical; }
+.editor-pane { padding: 0; overflow: hidden; }
+.editor-wrap { display: flex; height: calc(100vh - 52px); }
+.gutter {
+  margin: 0; padding: 12px 8px; background: #1e293b; color: #64748b;
+  text-align: right; user-select: none; line-height: 1.5; font-size: 0.875rem;
+  font-family: 'Consolas', monospace;
+}
+.gutter span { display: block; }
+.editor {
+  flex: 1; border: none; resize: none; padding: 12px;
+  background: #0f172a; color: #e2e8f0; font-family: 'Consolas', monospace;
+  font-size: 0.875rem; line-height: 1.5; outline: none;
+}
